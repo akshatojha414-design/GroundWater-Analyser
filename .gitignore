@@ -1,3 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+catboost_info/
+desktop.ini
 anaconda_projects/
 **/.ipynb_checkpoints/
-
